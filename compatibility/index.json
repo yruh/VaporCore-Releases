@@ -2,7 +2,7 @@
   "format": 1,
   "revision": 2026112301,
   "platform": "windows-x86_64",
-  "core_version": "0.2.1-8560048963e7",
+  "core_version": "0.2.2-170ea5104925",
   "cloud_component_abi": 2,
   "supported_clients": [
     "253e0a11a4415b38c78a42f7bdd6ecc426455f06c1ba6453a48090df3142dbbc",
