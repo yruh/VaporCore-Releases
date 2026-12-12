@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "revision": 2026120901,
+  "revision": 2026121201,
   "platform": "windows-x86_64",
   "core_version": "0.2.4-b47ea6b87286",
   "cloud_component_abi": 2,
@@ -13,7 +13,9 @@
     "ef8dd74f6f97bc0b322a2d4e56d947abad3727dbfeafe763ca7d24bec455d922",
     "e3cb3a5b9f26886d71a9dc0c53d392fd2fc54b5b6188e70c2d32fc88120f53f9",
     "577869416ab31ed289972aac8659f3df2e806eb7c527e623fb7a7e0a32e0bd94",
-    "f56974f4ed0633282ea8088cbde7ff25592294713270e8e9f71951a611be84aa"
+    "f56974f4ed0633282ea8088cbde7ff25592294713270e8e9f71951a611be84aa",
+    "dadb333e0b44691133d1e85a894951d95f3833c07bbdcbe7b054c483e4acd9b5",
+    "1322f421cbc96df5423a1bc73cefd49bc8b4a50e02f4f601ce7b982e51afc0f1"
   ],
   "template": "v1/windows/compatibility-{component}-{sha256}.vcb",
   "clients": {
@@ -21,7 +23,7 @@
       "id": "windows.client.253e0a11.v19",
       "component": "steamclient",
       "architecture": "pe64-x86_64",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "v1/windows/compatibility-steamclient-253e0a11a4415b38c78a42f7bdd6ecc426455f06c1ba6453a48090df3142dbbc.vcb",
       "sha256": "715a137da2dcf064a27fe20409834b198a33817c0e9b49ba5017b2a9b6396ad3",
       "size": 7334
@@ -30,7 +32,7 @@
       "id": "windows.client.669fa08e.auto1",
       "component": "steamclient",
       "architecture": "pe64-x86_64",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "v1/windows/compatibility-steamclient-669fa08e259277fbf5a1dfe15ce88afe734e89151194304b44d92f418dcc985b.vcb",
       "sha256": "d1c392fdfa5f58fa38c1ba85e4fedf6a92ec1659b458a73c1fc07944a2f28509",
       "size": 7183
@@ -39,7 +41,7 @@
       "id": "windows.steamui.2dfb0a5d.auto1",
       "component": "steamui",
       "architecture": "pe64-x86_64",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "v1/windows/compatibility-steamui-2dfb0a5d50dd90667549cc7d413c7bfb0794c9af4ebaf08bf1cf7d938a11ea93.vcb",
       "sha256": "feaa08badd2fb48e1c3eab5167d17ed7ff33179b29697d6b01851b08da209bc0",
       "size": 863
@@ -48,7 +50,7 @@
       "id": "windows.client.406d0037.auto1",
       "component": "steamclient",
       "architecture": "pe64-x86_64",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "v1/windows/compatibility-steamclient-406d0037a3216091316753ffd3f33f2da90636463b4a0f00642ccc0e0b573e00.vcb",
       "sha256": "3987b124144d1aa2a6924799543dad153b1d79a4299bb29c75abed2e99da5245",
       "size": 7183
@@ -57,7 +59,7 @@
       "id": "windows.steamui.3eadf5ef.auto1",
       "component": "steamui",
       "architecture": "pe64-x86_64",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "v1/windows/compatibility-steamui-3eadf5ef5adeea83ed881242e4e150a711c7956961cb2065b016b54e4f490de6.vcb",
       "sha256": "34492952c75eec4aadcbcd9bbe10650acc478189d16d166a76c861f2385ccbe4",
       "size": 847
@@ -66,7 +68,7 @@
       "id": "windows.client.ef8dd74f.auto1",
       "component": "steamclient",
       "architecture": "pe64-x86_64",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "v1/windows/compatibility-steamclient-ef8dd74f6f97bc0b322a2d4e56d947abad3727dbfeafe763ca7d24bec455d922.vcb",
       "sha256": "c2f6e5f6f09d3b5bae4dc23a2920525ed21bb92776ae4961e92cde09576fd775",
       "size": 7183
@@ -75,7 +77,7 @@
       "id": "windows.steamui.e3cb3a5b.auto1",
       "component": "steamui",
       "architecture": "pe64-x86_64",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "v1/windows/compatibility-steamui-e3cb3a5b9f26886d71a9dc0c53d392fd2fc54b5b6188e70c2d32fc88120f53f9.vcb",
       "sha256": "c6a60bcc534157147c0380ebab5a109184c722e2afee9825971b7e20881cb4ea",
       "size": 847
@@ -84,7 +86,7 @@
       "id": "windows.client.57786941.auto1",
       "component": "steamclient",
       "architecture": "pe64-x86_64",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "v1/windows/compatibility-steamclient-577869416ab31ed289972aac8659f3df2e806eb7c527e623fb7a7e0a32e0bd94.vcb",
       "sha256": "9a963212804ab712161f914f050cc198d8185c016c0e2c0c139d7cf7345fc398",
       "size": 7183
@@ -93,9 +95,27 @@
       "id": "windows.steamui.f56974f4.auto1",
       "component": "steamui",
       "architecture": "pe64-x86_64",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "v1/windows/compatibility-steamui-f56974f4ed0633282ea8088cbde7ff25592294713270e8e9f71951a611be84aa.vcb",
       "sha256": "cf38f1b555321dacbabc5a97dbdaf8b9390616feda24577ed9b762baee7f61bf",
+      "size": 847
+    },
+    "dadb333e0b44691133d1e85a894951d95f3833c07bbdcbe7b054c483e4acd9b5": {
+      "id": "windows.client.dadb333e.auto1",
+      "component": "steamclient",
+      "architecture": "pe64-x86_64",
+      "revision": 2026121201,
+      "asset": "v1/windows/compatibility-steamclient-dadb333e0b44691133d1e85a894951d95f3833c07bbdcbe7b054c483e4acd9b5.vcb",
+      "sha256": "db58aff064e4a1b8a2e86d22e18f634aff3bf0e20da065de955864db770d1e5f",
+      "size": 7183
+    },
+    "1322f421cbc96df5423a1bc73cefd49bc8b4a50e02f4f601ce7b982e51afc0f1": {
+      "id": "windows.steamui.1322f421.auto1",
+      "component": "steamui",
+      "architecture": "pe64-x86_64",
+      "revision": 2026121201,
+      "asset": "v1/windows/compatibility-steamui-1322f421cbc96df5423a1bc73cefd49bc8b4a50e02f4f601ce7b982e51afc0f1.vcb",
+      "sha256": "b7c5809f702dfa4acd6b2dfbcc8e8529c1bf50bed8a212322513c75810af3321",
       "size": 847
     }
   },
@@ -103,33 +123,41 @@
     {
       "steamclient_sha256": "406d0037a3216091316753ffd3f33f2da90636463b4a0f00642ccc0e0b573e00",
       "steamui_sha256": "3eadf5ef5adeea83ed881242e4e150a711c7956961cb2065b016b54e4f490de6",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "steamclient/406d0037a3216091316753ffd3f33f2da90636463b4a0f00642ccc0e0b573e00.abi.vcb",
-      "sha256": "8b793b150f66eaee6db8a704862815f7ae2c7dbb026d9b77c08a7798aa73d572",
+      "sha256": "e5595dce0facaa74bbb147ec826eddef259270e677396b3b29c662f3bb926a14",
       "size": 1163
     },
     {
       "steamclient_sha256": "669fa08e259277fbf5a1dfe15ce88afe734e89151194304b44d92f418dcc985b",
       "steamui_sha256": "2dfb0a5d50dd90667549cc7d413c7bfb0794c9af4ebaf08bf1cf7d938a11ea93",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "steamclient/669fa08e259277fbf5a1dfe15ce88afe734e89151194304b44d92f418dcc985b.abi.vcb",
-      "sha256": "631e786dea40cb7fd5f59193da4c7770537997f1e21c69d797d14b4a676bc586",
+      "sha256": "8144d79b52b5396a4ed9fc0e4c3f3848a76b5133d0b17fff242c26eab6dde56f",
       "size": 1164
     },
     {
       "steamclient_sha256": "ef8dd74f6f97bc0b322a2d4e56d947abad3727dbfeafe763ca7d24bec455d922",
       "steamui_sha256": "e3cb3a5b9f26886d71a9dc0c53d392fd2fc54b5b6188e70c2d32fc88120f53f9",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "steamclient/ef8dd74f6f97bc0b322a2d4e56d947abad3727dbfeafe763ca7d24bec455d922.abi.vcb",
-      "sha256": "6773876043789c59f153074a11b0dde3642e486a7a52b96bee0788eed414676b",
+      "sha256": "8246965bd3a21e5d84f18fb4ff83deb4378b3f401e695a7a7a3f828820755a45",
       "size": 1163
     },
     {
       "steamclient_sha256": "577869416ab31ed289972aac8659f3df2e806eb7c527e623fb7a7e0a32e0bd94",
       "steamui_sha256": "f56974f4ed0633282ea8088cbde7ff25592294713270e8e9f71951a611be84aa",
-      "revision": 2026120901,
+      "revision": 2026121201,
       "asset": "steamclient/577869416ab31ed289972aac8659f3df2e806eb7c527e623fb7a7e0a32e0bd94.abi.vcb",
-      "sha256": "f0d282dbeeea5ff0fd1db9653a43f7a7c9b94bced681a54623d66da6d2416de1",
+      "sha256": "345b3c2a1ac0074e817452f35a6ed8f2f6d62ecad4af561ae702a883d2bf6044",
+      "size": 1163
+    },
+    {
+      "steamclient_sha256": "dadb333e0b44691133d1e85a894951d95f3833c07bbdcbe7b054c483e4acd9b5",
+      "steamui_sha256": "1322f421cbc96df5423a1bc73cefd49bc8b4a50e02f4f601ce7b982e51afc0f1",
+      "revision": 2026121201,
+      "asset": "steamclient/dadb333e0b44691133d1e85a894951d95f3833c07bbdcbe7b054c483e4acd9b5.abi.vcb",
+      "sha256": "c73cee8f53200b6971d988186b8135cfcfc655326cb713f8826597bde43a14e1",
       "size": 1163
     }
   ]
